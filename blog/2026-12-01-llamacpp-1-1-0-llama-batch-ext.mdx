@@ -1,0 +1,19 @@
+---
+title: "LlamaCPP v1.1.0 deprecates llama_batch, adds TTS and Inkling 2 models"
+authors: [seriousjul]
+tags: [project, llamacpp]
+slug: 2026-12-01-llamacpp-1-1-0-llama-batch-ext
+---
+
+llama.cpp shipped v1.1.0 on 2026-11-26, its first stable release after the 1.0.0 milestone. The release adds a large wave of new model families (Inkling 2 base/Mini/DSpark, Domyn Edge 4B, Zaya1 8B, RAON-1-mini, Hy4 flash) plus a big set of TTS and audio models, deprecates the old llama_batch API in favor of llama_batch_ext, and ships a redesigned Llama Chat web UI.
+
+## Releases
+- v1.1.0 was released on 2026-11-26: adds the Inkling 2 family (base, Mini, DSpark), Domyn Edge 4B, Zaya1 8B, RAON-1-mini and Hy4 flash models, and a large set of TTS/audio models (Kokoro, Zonos3-Mini, VoxCPM2, MiniMax-Music3 and more); ggml is updated to v1.1.1. Source: https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0
+
+## Features
+- The old llama_batch API is deprecated in favor of llama_batch_ext, a notable API-level breaking change for C/C++ users. Source: https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0
+- Automatic per-tensor quantization targeting a bits-per-weight (bpw) or size budget was added. Source: https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0
+- A redesigned Llama Chat web UI ships with voice messages and agent traces. Source: https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0
+
+## Sources
+- https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0
