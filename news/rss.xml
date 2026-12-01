@@ -4,10 +4,108 @@
         <title>SeriousJul Blog</title>
         <link>https://seriousjul.github.io/news</link>
         <description>SeriousJul Blog</description>
-        <lastBuildDate>Tue, 24 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[Coder 2.37.15 adds tunnel setup token and security fixes]]></title>
+            <link>https://seriousjul.github.io/news/2026-12-01-coder-2-37-15-setup-token</link>
+            <guid>https://seriousjul.github.io/news/2026-12-01-coder-2-37-15-setup-token</guid>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Coder shipped stable patch release v2.37.15 on November 25, 2026, requiring a setup token to create the first user on a tunnel and fixing several server bugs, including an OpenTelemetry dependency bump addressing CVE-2026-128086. The same patch set was backported to the 2.34 line as v2.34.22.]]></description>
+            <content:encoded><![CDATA[<p>Coder shipped stable patch release v2.37.15 on November 25, 2026, requiring a setup token to create the first user on a tunnel and fixing several server bugs, including an OpenTelemetry dependency bump addressing CVE-2026-128086. The same patch set was backported to the 2.34 line as v2.34.22.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="releases">Releases<a href="https://seriousjul.github.io/news/2026-12-01-coder-2-37-15-setup-token#releases" class="hash-link" aria-label="Direct link to Releases" title="Direct link to Releases" translate="no">​</a></h2>
+<ul>
+<li class="">v2.37.15 (stable) released on November 25, 2026, containing a new setup-token feature, server bug fixes, and an OpenTelemetry v1.47.0 bump for CVE-2026-128086: <a href="https://github.com/coder/coder/releases/tag/v2.37.15" target="_blank" rel="noopener noreferrer" class="">https://github.com/coder/coder/releases/tag/v2.37.15</a></li>
+<li class="">v2.34.22 released on November 25, 2026 on the 2.34 line with the same patch set (setup token, CSRF normalization, first-user race fix, SSH hostname prefix glob rejection): <a href="https://github.com/coder/coder/releases/tag/v2.34.22" target="_blank" rel="noopener noreferrer" class="">https://github.com/coder/coder/releases/tag/v2.34.22</a></li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="features">Features<a href="https://seriousjul.github.io/news/2026-12-01-coder-2-37-15-setup-token#features" class="hash-link" aria-label="Direct link to Features" title="Direct link to Features" translate="no">​</a></h2>
+<ul>
+<li class="">A setup token is now required to create the first user on a tunnel (PR #32324), included in both v2.37.15 and v2.34.22: <a href="https://github.com/coder/coder/releases/tag/v2.37.15" target="_blank" rel="noopener noreferrer" class="">https://github.com/coder/coder/releases/tag/v2.37.15</a></li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixes-and-other">Fixes and other<a href="https://seriousjul.github.io/news/2026-12-01-coder-2-37-15-setup-token#fixes-and-other" class="hash-link" aria-label="Direct link to Fixes and other" title="Direct link to Fixes and other" translate="no">​</a></h2>
+<ul>
+<li class="">Server: repeated slashes are normalized before the CSRF exemption check (PR #29798): <a href="https://github.com/coder/coder/releases/tag/v2.37.15" target="_blank" rel="noopener noreferrer" class="">https://github.com/coder/coder/releases/tag/v2.37.15</a></li>
+<li class="">Server: only one request can create the first user, fixing a race condition (PR #32417): <a href="https://github.com/coder/coder/releases/tag/v2.37.15" target="_blank" rel="noopener noreferrer" class="">https://github.com/coder/coder/releases/tag/v2.37.15</a></li>
+<li class="">Server: list endpoints no longer return 500 errors for ID-scoped allow-list API keys: <a href="https://github.com/coder/coder/releases/tag/v2.37.15" target="_blank" rel="noopener noreferrer" class="">https://github.com/coder/coder/releases/tag/v2.37.15</a></li>
+<li class="">Server: glob characters are rejected in the SSH hostname prefix: <a href="https://github.com/coder/coder/releases/tag/v2.37.15" target="_blank" rel="noopener noreferrer" class="">https://github.com/coder/coder/releases/tag/v2.37.15</a></li>
+<li class="">OpenTelemetry dependency bumped to v1.47.0 to address CVE-2026-128086: <a href="https://github.com/coder/coder/releases/tag/v2.37.15" target="_blank" rel="noopener noreferrer" class="">https://github.com/coder/coder/releases/tag/v2.37.15</a></li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="sources">Sources<a href="https://seriousjul.github.io/news/2026-12-01-coder-2-37-15-setup-token#sources" class="hash-link" aria-label="Direct link to Sources" title="Direct link to Sources" translate="no">​</a></h2>
+<ul>
+<li class=""><a href="https://github.com/coder/coder/releases/tag/v2.37.15" target="_blank" rel="noopener noreferrer" class="">https://github.com/coder/coder/releases/tag/v2.37.15</a></li>
+<li class=""><a href="https://github.com/coder/coder/releases/tag/v2.34.22" target="_blank" rel="noopener noreferrer" class="">https://github.com/coder/coder/releases/tag/v2.34.22</a></li>
+</ul>]]></content:encoded>
+            <category>Project</category>
+            <category>Coder</category>
+        </item>
+        <item>
+            <title><![CDATA[LlamaCPP v1.1.0 deprecates llama_batch, adds TTS and Inkling 2 models]]></title>
+            <link>https://seriousjul.github.io/news/2026-12-01-llamacpp-1-1-0-llama-batch-ext</link>
+            <guid>https://seriousjul.github.io/news/2026-12-01-llamacpp-1-1-0-llama-batch-ext</guid>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[llama.cpp shipped v1.1.0 on 2026-11-26, its first stable release after the 1.0.0 milestone. The release adds a large wave of new model families (Inkling 2 base/Mini/DSpark, Domyn Edge 4B, Zaya1 8B, RAON-1-mini, Hy4 flash) plus a big set of TTS and audio models, deprecates the old llamabatch API in favor of llamabatch_ext, and ships a redesigned Llama Chat web UI.]]></description>
+            <content:encoded><![CDATA[<p>llama.cpp shipped v1.1.0 on 2026-11-26, its first stable release after the 1.0.0 milestone. The release adds a large wave of new model families (Inkling 2 base/Mini/DSpark, Domyn Edge 4B, Zaya1 8B, RAON-1-mini, Hy4 flash) plus a big set of TTS and audio models, deprecates the old llama_batch API in favor of llama_batch_ext, and ships a redesigned Llama Chat web UI.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="releases">Releases<a href="https://seriousjul.github.io/news/2026-12-01-llamacpp-1-1-0-llama-batch-ext#releases" class="hash-link" aria-label="Direct link to Releases" title="Direct link to Releases" translate="no">​</a></h2>
+<ul>
+<li class="">v1.1.0 was released on 2026-11-26: adds the Inkling 2 family (base, Mini, DSpark), Domyn Edge 4B, Zaya1 8B, RAON-1-mini and Hy4 flash models, and a large set of TTS/audio models (Kokoro, Zonos3-Mini, VoxCPM2, MiniMax-Music3 and more); ggml is updated to v1.1.1. Source: <a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer" class="">https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0</a></li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="features">Features<a href="https://seriousjul.github.io/news/2026-12-01-llamacpp-1-1-0-llama-batch-ext#features" class="hash-link" aria-label="Direct link to Features" title="Direct link to Features" translate="no">​</a></h2>
+<ul>
+<li class="">The old llama_batch API is deprecated in favor of llama_batch_ext, a notable API-level breaking change for C/C++ users. Source: <a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer" class="">https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0</a></li>
+<li class="">Automatic per-tensor quantization targeting a bits-per-weight (bpw) or size budget was added. Source: <a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer" class="">https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0</a></li>
+<li class="">A redesigned Llama Chat web UI ships with voice messages and agent traces. Source: <a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer" class="">https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0</a></li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="sources">Sources<a href="https://seriousjul.github.io/news/2026-12-01-llamacpp-1-1-0-llama-batch-ext#sources" class="hash-link" aria-label="Direct link to Sources" title="Direct link to Sources" translate="no">​</a></h2>
+<ul>
+<li class=""><a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer" class="">https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0</a></li>
+</ul>]]></content:encoded>
+            <category>Project</category>
+            <category>llamacpp</category>
+        </item>
+        <item>
+            <title><![CDATA[n8n 3.4.1 stable ships AI builder and MCP fixes]]></title>
+            <link>https://seriousjul.github.io/news/2026-12-01-n8n-3-4-1-openrouter-reasoning</link>
+            <guid>https://seriousjul.github.io/news/2026-12-01-n8n-3-4-1-openrouter-reasoning</guid>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[n8n published stable release 3.4.1 on 2026-11-26, the latest release in the 3.x line. The update is a maintenance release focused on bug fixes, with the headline change making the AI builder apply the configured reasoning effort to OpenRouter.]]></description>
+            <content:encoded><![CDATA[<p>n8n published stable release 3.4.1 on 2026-11-26, the latest release in the 3.x line. The update is a maintenance release focused on bug fixes, with the headline change making the AI builder apply the configured reasoning effort to OpenRouter.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="releases">Releases<a href="https://seriousjul.github.io/news/2026-12-01-n8n-3-4-1-openrouter-reasoning#releases" class="hash-link" aria-label="Direct link to Releases" title="Direct link to Releases" translate="no">​</a></h2>
+<ul>
+<li class="">2026-11-26: n8n 3.4.1 stable released (marked latest, prerelease=false). Bug fixes include applying the configured reasoning effort to OpenRouter in the AI builder (<a href="https://github.com/n8n-io/n8n/issues/45004" target="_blank" rel="noopener noreferrer" class="">#45004</a>), applying the execution data size limit in MCP get_workflow_execution (<a href="https://github.com/n8n-io/n8n/issues/45097" target="_blank" rel="noopener noreferrer" class="">#45097</a>), community package supportedNodesApiVersion v3 compatibility, and loading the Assistant session timeline through the system agent routes (<a href="https://github.com/n8n-io/n8n/issues/45010" target="_blank" rel="noopener noreferrer" class="">#45010</a>). Source: <a href="https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.1" target="_blank" rel="noopener noreferrer" class="">n8n@3.4.1 release</a></li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="sources">Sources<a href="https://seriousjul.github.io/news/2026-12-01-n8n-3-4-1-openrouter-reasoning#sources" class="hash-link" aria-label="Direct link to Sources" title="Direct link to Sources" translate="no">​</a></h2>
+<ul>
+<li class=""><a href="https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.1" target="_blank" rel="noopener noreferrer" class="">https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.1</a></li>
+</ul>]]></content:encoded>
+            <category>Project</category>
+            <category>n8n</category>
+        </item>
+        <item>
+            <title><![CDATA[Strata 0.2.23 lands NVIDIA Inkling 0.1.71 engine]]></title>
+            <link>https://seriousjul.github.io/news/2026-12-01-strata-0-2-23-inkling-nvidia</link>
+            <guid>https://seriousjul.github.io/news/2026-12-01-strata-0-2-23-inkling-nvidia</guid>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Strata 0.2.23 was released on 27 November 2026, and a day later (28 Nov) the NVIDIA Inkling engine was updated to 0.1.71, which roughly doubles throughput under many concurrent users. The release also ships new Inkling model files, a DFlash 2 drafter, and default fast mode on many NVIDIA and Apple M5 Max cards. A Japanese YouTube review measured the speedup on an RTX 5060 Ti.]]></description>
+            <content:encoded><![CDATA[<p>Strata 0.2.23 was released on 27 November 2026, and a day later (28 Nov) the NVIDIA Inkling engine was updated to 0.1.71, which roughly doubles throughput under many concurrent users. The release also ships new Inkling model files, a DFlash 2 drafter, and default fast mode on many NVIDIA and Apple M5 Max cards. A Japanese YouTube review measured the speedup on an RTX 5060 Ti.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="releases">Releases<a href="https://seriousjul.github.io/news/2026-12-01-strata-0-2-23-inkling-nvidia#releases" class="hash-link" aria-label="Direct link to Releases" title="Direct link to Releases" translate="no">​</a></h2>
+<ul>
+<li class="">27 Nov 2026: Stable Strata 0.2.23 released (app and Terminal 0.2.23, Control and Inkling engines 0.1.70). It includes five new Inkling 2 Mini model files (SQ-20 v2, SQ-15, SQ-10, GSQ-RCO IQ3_S, UD-Q4_K_XL), a new DFlash 2 drafter, fast mode on by default on many NVIDIA and Apple M5 Max cards, and support for custom/fine-tuned model files. (<a href="https://github.com/Niko1221/Strata/releases/tag/v0.2.23" target="_blank" rel="noopener noreferrer" class="">release notes</a>)</li>
+<li class="">28 Nov 2026: NVIDIA Inkling engine updated from 0.1.70 to 0.1.71 via <code>strata update --yes</code> (app stays 0.2.23; AMD, Intel and Mac engines unchanged). Waiting requests start sooner, 24 GB cards can move part of the context to system RAM, and many-user throughput nearly doubles (e.g. RTX 5090 64 users 626 to 1,237 tok/s); IQ3_S prompt reading is roughly 2x faster with identical long-document answers after restarts. (<a href="https://github.com/Niko1221/Strata/releases/tag/v0.2.23" target="_blank" rel="noopener noreferrer" class="">release notes</a>)</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="community">Community<a href="https://seriousjul.github.io/news/2026-12-01-strata-0-2-23-inkling-nvidia#community" class="hash-link" aria-label="Direct link to Community" title="Direct link to Community" translate="no">​</a></h2>
+<ul>
+<li class="">29 Nov 2026: A Japanese YouTube review benchmarked Strata 0.2.23 on an RTX 5060 Ti, reporting roughly a 3x speedup that comes solely from the NVIDIA-only Inkling 0.1.71 engine update, while AMD, Intel and Mac engines remain at 0.1.70. (<a href="https://www.youtube.com/watch?v=sX-pw_KFt50" target="_blank" rel="noopener noreferrer" class="">video</a>)</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="sources">Sources<a href="https://seriousjul.github.io/news/2026-12-01-strata-0-2-23-inkling-nvidia#sources" class="hash-link" aria-label="Direct link to Sources" title="Direct link to Sources" translate="no">​</a></h2>
+<ul>
+<li class=""><a href="https://github.com/Niko1221/Strata/releases/tag/v0.2.23" target="_blank" rel="noopener noreferrer" class="">https://github.com/Niko1221/Strata/releases/tag/v0.2.23</a></li>
+<li class=""><a href="https://www.youtube.com/watch?v=sX-pw_KFt50" target="_blank" rel="noopener noreferrer" class="">https://www.youtube.com/watch?v=sX-pw_KFt50</a></li>
+</ul>]]></content:encoded>
+            <category>Project</category>
+            <category>Strata</category>
+        </item>
         <item>
             <title><![CDATA[Coder ranks No. 150 on 2026 Deloitte Technology Fast 500]]></title>
             <link>https://seriousjul.github.io/news/2026-11-24-coder-deloitte-fast-500-rank-150</link>
@@ -393,111 +491,6 @@
 </ul>]]></content:encoded>
             <category>Project</category>
             <category>Ninfer4090</category>
-        </item>
-        <item>
-            <title><![CDATA[Omarchy 4.5 lands with desktop mode and Apple Silicon support]]></title>
-            <link>https://seriousjul.github.io/news/2026-11-11-omarchy-4-5-released</link>
-            <guid>https://seriousjul.github.io/news/2026-11-11-omarchy-4-5-released</guid>
-            <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Omarchy 4.5 (codenamed Quattro RS) shipped on November 5, 2026 as the project's first big feature release since Quattro, after more than 740 pull requests from 180+ contributors in twelve weeks. The headline changes: a traditional desktop mode alongside the tiling default, native installation on Apple Silicon MacBooks (M1/M2/M3/Neo), and interface support for 50 languages. The project also expanded beyond x86_64 for the first time, with reported support for NVIDIA N1X laptops and DGX Spark, while Snapdragon X laptop support is forthcoming.]]></description>
-            <content:encoded><![CDATA[<p>Omarchy 4.5 (codenamed Quattro RS) shipped on November 5, 2026 as the project's first big feature release since Quattro, after more than 740 pull requests from 180+ contributors in twelve weeks. The headline changes: a traditional desktop mode alongside the tiling default, native installation on Apple Silicon MacBooks (M1/M2/M3/Neo), and interface support for 50 languages. The project also expanded beyond x86_64 for the first time, with reported support for NVIDIA N1X laptops and DGX Spark, while Snapdragon X laptop support is forthcoming.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="releases">Releases<a href="https://seriousjul.github.io/news/2026-11-11-omarchy-4-5-released#releases" class="hash-link" aria-label="Direct link to Releases" title="Direct link to Releases" translate="no">​</a></h2>
-<ul>
-<li class="">Omarchy v4.5.0 (Quattro RS) was released to GitHub on November 5, 2026: the first major feature release since Quattro, adding a traditional desktop mode next to the tiling default, a native installer for M1/M2/M3/Neo MacBooks, and 50 languages (<a href="https://github.com/omacom/omarchy/releases/tag/v4.5.0" target="_blank" rel="noopener noreferrer" class="">source</a>).</li>
-<li class="">The release was announced on the project's news page on November 4, 2026, with instructions for existing users (Update &gt; Omarchy) and a direct download for new machines (<a href="https://omarchy.org/news/2026/11/omarchy-4-5/" target="_blank" rel="noopener noreferrer" class="">source</a>).</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="features">Features<a href="https://seriousjul.github.io/news/2026-11-11-omarchy-4-5-released#features" class="hash-link" aria-label="Direct link to Features" title="Direct link to Features" translate="no">​</a></h2>
-<ul>
-<li class="">Floating workspaces with a dock: Super + L cycles any workspace between tiling, scrolling, and floating; floating windows get themed titlebars, a dock of pinned and running apps, and Super + M minimizes to the dock (<a href="https://omarchy.org/news/2026/11/omarchy-4-5/" target="_blank" rel="noopener noreferrer" class="">source</a>).</li>
-<li class="">Native Apple Silicon support: the Omarchy M team shipped a native Mac installer for M1/M2/M3/Neo MacBooks, building on Asahi Linux work (<a href="https://omarchy.org/news/2026/11/omarchy-4-5/" target="_blank" rel="noopener noreferrer" class="">source</a>).</li>
-<li class="">First multi-architecture release: beyond x86_64, Phoronix reports support for Apple Silicon hardware, NVIDIA N1X laptops, and DGX Spark desktops, with Snapdragon X support planned (<a href="https://www.phoronix.com/news/Omarchy-4.5-Released" target="_blank" rel="noopener noreferrer" class="">source</a>).</li>
-<li class="">More desktop customizations, including per-monitor workspaces, rebuilt notifications, an Appearance menu, and four new default apps (Hype, Monologue, Signed, Disktree), plus 50 languages (<a href="https://omarchy.org/news/2026/11/omarchy-4-5/" target="_blank" rel="noopener noreferrer" class="">source</a>).</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="community">Community<a href="https://seriousjul.github.io/news/2026-11-11-omarchy-4-5-released#community" class="hash-link" aria-label="Direct link to Community" title="Direct link to Community" translate="no">​</a></h2>
-<ul>
-<li class="">Phoronix covered the release on November 5, 2026, highlighting the distro's expansion beyond x86_64 and its new desktop customization options (<a href="https://www.phoronix.com/news/Omarchy-4.5-Released" target="_blank" rel="noopener noreferrer" class="">source</a>).</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="sources">Sources<a href="https://seriousjul.github.io/news/2026-11-11-omarchy-4-5-released#sources" class="hash-link" aria-label="Direct link to Sources" title="Direct link to Sources" translate="no">​</a></h2>
-<ul>
-<li class=""><a href="https://github.com/omacom/omarchy/releases/tag/v4.5.0" target="_blank" rel="noopener noreferrer" class="">https://github.com/omacom/omarchy/releases/tag/v4.5.0</a></li>
-<li class=""><a href="https://omarchy.org/news/2026/11/omarchy-4-5/" target="_blank" rel="noopener noreferrer" class="">https://omarchy.org/news/2026/11/omarchy-4-5/</a></li>
-<li class=""><a href="https://www.phoronix.com/news/Omarchy-4.5-Released" target="_blank" rel="noopener noreferrer" class="">https://www.phoronix.com/news/Omarchy-4.5-Released</a></li>
-</ul>]]></content:encoded>
-            <category>Project</category>
-            <category>Omarchy</category>
-        </item>
-        <item>
-            <title><![CDATA[Omarchy Core grows: Alcantara and Skyum join, Greptile becomes Distinguished Corporate Patron]]></title>
-            <link>https://seriousjul.github.io/news/2026-11-11-omarchy-core-grows</link>
-            <guid>https://seriousjul.github.io/news/2026-11-11-omarchy-core-grows</guid>
-            <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Omarchy announced major growth on its people side this month. Marcelo Alcantara and Birk Skyum, credited as two of the people doing the most to take Omarchy beyond x86, joined Omarchy Core on November 5. The Omacom Foundation also added Greptile as a Distinguished Corporate Patron (October 15) and hired HANCORE as Head of Design and Community (October 27).]]></description>
-            <content:encoded><![CDATA[<p>Omarchy announced major growth on its people side this month. Marcelo Alcantara and Birk Skyum, credited as two of the people doing the most to take Omarchy beyond x86, joined Omarchy Core on November 5. The Omacom Foundation also added Greptile as a Distinguished Corporate Patron (October 15) and hired HANCORE as Head of Design and Community (October 27).</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="community">Community<a href="https://seriousjul.github.io/news/2026-11-11-omarchy-core-grows#community" class="hash-link" aria-label="Direct link to Community" title="Direct link to Community" translate="no">​</a></h2>
-<ul>
-<li class="">On November 5, 2026, Omarchy announced that Marcelo Alcantara and Birk Skyum are joining Omarchy Core. Alcantara coordinated the Omarchy M effort, a sixteen-person team that shipped the native macOS installer in Omarchy 4.5, letting Omarchy run alongside macOS on Apple Silicon Macs; Skyum's work on Omarchy Dragon is also highlighted in the post. Source: <a href="https://omarchy.org/news/2026/11/marcelo-alcantara-and-birk-skyum-join-omarchy-core/" target="_blank" rel="noopener noreferrer" class="">https://omarchy.org/news/2026/11/marcelo-alcantara-and-birk-skyum-join-omarchy-core/</a></li>
-<li class="">On October 15, 2026, the Omacom Foundation announced Greptile as a Distinguished Corporate Patron, contributing $150,000 in tokens for its PR review service so every pull request coming into Omarchy can be reviewed. The post notes Greptile has already reviewed almost 1,500 pull requests, and that across the 60 most recently merged PRs it reviewed, it flagged 39 issues it rated as serious, including a Turkish-locale lowercasing bug in laptop model matching. Source: <a href="https://omarchy.org/news/2026/10/greptile-joins-as-a-distinguished-corporate-patron/" target="_blank" rel="noopener noreferrer" class="">https://omarchy.org/news/2026/10/greptile-joins-as-a-distinguished-corporate-patron/</a></li>
-<li class="">On October 27, 2026, the Omacom Foundation announced it is hiring HANCORE as Head of Design and Community, making him its fourth staff member alongside Krzysztof on Kernel, outfoxxed on Shell, and Emir on Infrastructure. He moves from his Omarchy AIR residency seat, where he started the plugin marketplace that grew into the official plugin catalogue with six thousand plugins, and whose themes (Solitude and Last Horizon) ship with Omarchy. Source: <a href="https://omarchy.org/news/2026/10/omacom-foundation-hires-hancore/" target="_blank" rel="noopener noreferrer" class="">https://omarchy.org/news/2026/10/omacom-foundation-hires-hancore/</a></li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="sources">Sources<a href="https://seriousjul.github.io/news/2026-11-11-omarchy-core-grows#sources" class="hash-link" aria-label="Direct link to Sources" title="Direct link to Sources" translate="no">​</a></h2>
-<ul>
-<li class=""><a href="https://omarchy.org/news/2026/11/marcelo-alcantara-and-birk-skyum-join-omarchy-core/" target="_blank" rel="noopener noreferrer" class="">https://omarchy.org/news/2026/11/marcelo-alcantara-and-birk-skyum-join-omarchy-core/</a></li>
-<li class=""><a href="https://omarchy.org/news/2026/10/greptile-joins-as-a-distinguished-corporate-patron/" target="_blank" rel="noopener noreferrer" class="">https://omarchy.org/news/2026/10/greptile-joins-as-a-distinguished-corporate-patron/</a></li>
-<li class=""><a href="https://omarchy.org/news/2026/10/omacom-foundation-hires-hancore/" target="_blank" rel="noopener noreferrer" class="">https://omarchy.org/news/2026/10/omacom-foundation-hires-hancore/</a></li>
-</ul>]]></content:encoded>
-            <category>Project</category>
-            <category>Omarchy</category>
-        </item>
-        <item>
-            <title><![CDATA[OmniRoute ships stable releases v3.8.53 and v3.8.52]]></title>
-            <link>https://seriousjul.github.io/news/2026-11-11-omniroute-stable-releases</link>
-            <guid>https://seriousjul.github.io/news/2026-11-11-omniroute-stable-releases</guid>
-            <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[OmniRoute shipped two stable releases in this window: v3.8.52 on 2026-10-19 and v3.8.53 on 2026-11-06, the latter now marked as the latest release. Both carried large documented changelogs with attached release notes and credited large contributor bases.]]></description>
-            <content:encoded><![CDATA[<p>OmniRoute shipped two stable releases in this window: v3.8.52 on 2026-10-19 and v3.8.53 on 2026-11-06, the latter now marked as the latest release. Both carried large documented changelogs with attached release notes and credited large contributor bases.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="releases">Releases<a href="https://seriousjul.github.io/news/2026-11-11-omniroute-stable-releases#releases" class="hash-link" aria-label="Direct link to Releases" title="Direct link to Releases" translate="no">​</a></h2>
-<ul>
-<li class="">v3.8.53 (2026-11-06): shipped as a stable release and is currently the latest; it includes 1,189 documented changes from 1,162 commits, with complete notes attached as CHANGELOG-v3.8.53.md. Source: <a href="https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.53" target="_blank" rel="noopener noreferrer" class="">https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.53</a></li>
-<li class="">v3.8.52 (2026-10-19): published as a stable release with 1,442 documented changes (135 features, 1,112 fixes, 195 maintenance entries) from 1,386 commits, with full notes attached as CHANGELOG-v3.8.52.md. Source: <a href="https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.52" target="_blank" rel="noopener noreferrer" class="">https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.52</a></li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="community">Community<a href="https://seriousjul.github.io/news/2026-11-11-omniroute-stable-releases#community" class="hash-link" aria-label="Direct link to Community" title="Direct link to Community" translate="no">​</a></h2>
-<ul>
-<li class="">The release pages for v3.8.52 (2026-10-19) and v3.8.53 (2026-11-06) thank their contributor bases: 306 external contributors for v3.8.52 and 222 people contributing to v3.8.53. Sources: <a href="https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.52" target="_blank" rel="noopener noreferrer" class="">https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.52</a>, <a href="https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.53" target="_blank" rel="noopener noreferrer" class="">https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.53</a></li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="sources">Sources<a href="https://seriousjul.github.io/news/2026-11-11-omniroute-stable-releases#sources" class="hash-link" aria-label="Direct link to Sources" title="Direct link to Sources" translate="no">​</a></h2>
-<ul>
-<li class=""><a href="https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.52" target="_blank" rel="noopener noreferrer" class="">https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.52</a></li>
-<li class=""><a href="https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.53" target="_blank" rel="noopener noreferrer" class="">https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.53</a></li>
-</ul>]]></content:encoded>
-            <category>Project</category>
-            <category>omniroute</category>
-        </item>
-        <item>
-            <title><![CDATA[Strata 0.2.13 lands Strix Halo launch fix and DFlash2 defaults]]></title>
-            <link>https://seriousjul.github.io/news/2026-11-11-strata-0213-strix-halo-fix</link>
-            <guid>https://seriousjul.github.io/news/2026-11-11-strata-0213-strix-halo-fix</guid>
-            <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Strata 0.2.13 (engine 0.1.59) shipped on November 9, 2026 with new per-card DFlash2 drafting defaults, a much faster app start, an Intel Arc determinism fix, a Linux expert-store loading fix, and groundwork for Qwen4. Press coverage highlights the Strix Halo Terminal launch fix, which cut startup from up to about 10 minutes to 60-85 seconds, and notes the project has passed 42,000 GitHub stars.]]></description>
-            <content:encoded><![CDATA[<p>Strata 0.2.13 (engine 0.1.59) shipped on November 9, 2026 with new per-card DFlash2 drafting defaults, a much faster app start, an Intel Arc determinism fix, a Linux expert-store loading fix, and groundwork for Qwen4. Press coverage highlights the Strix Halo Terminal launch fix, which cut startup from up to about 10 minutes to 60-85 seconds, and notes the project has passed 42,000 GitHub stars.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="releases">Releases<a href="https://seriousjul.github.io/news/2026-11-11-strata-0213-strix-halo-fix#releases" class="hash-link" aria-label="Direct link to Releases" title="Direct link to Releases" translate="no">​</a></h2>
-<ul>
-<li class="">Strata 0.2.13 released on 2026-11-09 (app and Terminal 0.2.13, Control and all engine packages 0.1.59; DGX Spark also receives 0.2.13). The update brings new card-specific DFlash2 drafting defaults (49.1 tok/s on Strix Halo, +5.2%), a faster app start, and Qwen4 groundwork: <a href="https://github.com/Niko1221/Strata/releases/tag/v0.2.13" target="_blank" rel="noopener noreferrer" class="">release notes</a>.</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixes-and-other">Fixes and other<a href="https://seriousjul.github.io/news/2026-11-11-strata-0213-strix-halo-fix#fixes-and-other" class="hash-link" aria-label="Direct link to Fixes and other" title="Direct link to Fixes and other" translate="no">​</a></h2>
-<ul>
-<li class="">The release includes a Strix Halo Terminal launch fix reducing startup from up to ~594 s to 60-85 s, an Intel Arc determinism fix, and a fix for broken Linux expert-store loading, plus follow-up 0.2.13.1 letting the Linux desktop app set up models on Intel Arc cards: <a href="https://github.com/Niko1221/Strata/releases/tag/v0.2.13" target="_blank" rel="noopener noreferrer" class="">release notes</a>.</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="community">Community<a href="https://seriousjul.github.io/news/2026-11-11-strata-0213-strix-halo-fix#community" class="hash-link" aria-label="Direct link to Community" title="Direct link to Community" translate="no">​</a></h2>
-<ul>
-<li class="">Linux Compatible covered the 0.2.13 release on 2026-11-09, calling it the most practical update yet to the engine and noting Strata has climbed past 42,000 GitHub stars: <a href="https://www.linuxcompatible.org/story/strata-0213-strix-halo-launch-fix-and-qwen4-prep-for-the-125b-consumerpc-llm-engine/" target="_blank" rel="noopener noreferrer" class="">article</a>.</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="sources">Sources<a href="https://seriousjul.github.io/news/2026-11-11-strata-0213-strix-halo-fix#sources" class="hash-link" aria-label="Direct link to Sources" title="Direct link to Sources" translate="no">​</a></h2>
-<ul>
-<li class=""><a href="https://github.com/Niko1221/Strata/releases/tag/v0.2.13" target="_blank" rel="noopener noreferrer" class="">https://github.com/Niko1221/Strata/releases/tag/v0.2.13</a></li>
-<li class=""><a href="https://www.linuxcompatible.org/story/strata-0213-strix-halo-launch-fix-and-qwen4-prep-for-the-125b-consumerpc-llm-engine/" target="_blank" rel="noopener noreferrer" class="">https://www.linuxcompatible.org/story/strata-0213-strix-halo-launch-fix-and-qwen4-prep-for-the-125b-consumerpc-llm-engine/</a></li>
-</ul>]]></content:encoded>
-            <category>Project</category>
-            <category>Strata</category>
         </item>
     </channel>
 </rss>
