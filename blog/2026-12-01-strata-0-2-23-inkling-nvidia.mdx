@@ -1,0 +1,19 @@
+---
+title: "Strata 0.2.23 lands NVIDIA Inkling 0.1.71 engine"
+authors: [seriousjul]
+tags: [project, strata]
+slug: 2026-12-01-strata-0-2-23-inkling-nvidia
+---
+
+Strata 0.2.23 was released on 27 November 2026, and a day later (28 Nov) the NVIDIA Inkling engine was updated to 0.1.71, which roughly doubles throughput under many concurrent users. The release also ships new Inkling model files, a DFlash 2 drafter, and default fast mode on many NVIDIA and Apple M5 Max cards. A Japanese YouTube review measured the speedup on an RTX 5060 Ti.
+
+## Releases
+- 27 Nov 2026: Stable Strata 0.2.23 released (app and Terminal 0.2.23, Control and Inkling engines 0.1.70). It includes five new Inkling 2 Mini model files (SQ-20 v2, SQ-15, SQ-10, GSQ-RCO IQ3_S, UD-Q4_K_XL), a new DFlash 2 drafter, fast mode on by default on many NVIDIA and Apple M5 Max cards, and support for custom/fine-tuned model files. ([release notes](https://github.com/Niko1221/Strata/releases/tag/v0.2.23))
+- 28 Nov 2026: NVIDIA Inkling engine updated from 0.1.70 to 0.1.71 via `strata update --yes` (app stays 0.2.23; AMD, Intel and Mac engines unchanged). Waiting requests start sooner, 24 GB cards can move part of the context to system RAM, and many-user throughput nearly doubles (e.g. RTX 5090 64 users 626 to 1,237 tok/s); IQ3_S prompt reading is roughly 2x faster with identical long-document answers after restarts. ([release notes](https://github.com/Niko1221/Strata/releases/tag/v0.2.23))
+
+## Community
+- 29 Nov 2026: A Japanese YouTube review benchmarked Strata 0.2.23 on an RTX 5060 Ti, reporting roughly a 3x speedup that comes solely from the NVIDIA-only Inkling 0.1.71 engine update, while AMD, Intel and Mac engines remain at 0.1.70. ([video](https://www.youtube.com/watch?v=sX-pw_KFt50))
+
+## Sources
+- https://github.com/Niko1221/Strata/releases/tag/v0.2.23
+- https://www.youtube.com/watch?v=sX-pw_KFt50
