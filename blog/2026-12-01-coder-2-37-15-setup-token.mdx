@@ -1,0 +1,26 @@
+---
+title: "Coder 2.37.15 adds tunnel setup token and security fixes"
+authors: [seriousjul]
+tags: [project, coder]
+slug: 2026-12-01-coder-2-37-15-setup-token
+---
+
+Coder shipped stable patch release v2.37.15 on November 25, 2026, requiring a setup token to create the first user on a tunnel and fixing several server bugs, including an OpenTelemetry dependency bump addressing CVE-2026-128086. The same patch set was backported to the 2.34 line as v2.34.22.
+
+## Releases
+- v2.37.15 (stable) released on November 25, 2026, containing a new setup-token feature, server bug fixes, and an OpenTelemetry v1.47.0 bump for CVE-2026-128086: https://github.com/coder/coder/releases/tag/v2.37.15
+- v2.34.22 released on November 25, 2026 on the 2.34 line with the same patch set (setup token, CSRF normalization, first-user race fix, SSH hostname prefix glob rejection): https://github.com/coder/coder/releases/tag/v2.34.22
+
+## Features
+- A setup token is now required to create the first user on a tunnel (PR #32324), included in both v2.37.15 and v2.34.22: https://github.com/coder/coder/releases/tag/v2.37.15
+
+## Fixes and other
+- Server: repeated slashes are normalized before the CSRF exemption check (PR #29798): https://github.com/coder/coder/releases/tag/v2.37.15
+- Server: only one request can create the first user, fixing a race condition (PR #32417): https://github.com/coder/coder/releases/tag/v2.37.15
+- Server: list endpoints no longer return 500 errors for ID-scoped allow-list API keys: https://github.com/coder/coder/releases/tag/v2.37.15
+- Server: glob characters are rejected in the SSH hostname prefix: https://github.com/coder/coder/releases/tag/v2.37.15
+- OpenTelemetry dependency bumped to v1.47.0 to address CVE-2026-128086: https://github.com/coder/coder/releases/tag/v2.37.15
+
+## Sources
+- https://github.com/coder/coder/releases/tag/v2.37.15
+- https://github.com/coder/coder/releases/tag/v2.34.22
